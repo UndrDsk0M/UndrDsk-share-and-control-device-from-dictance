@@ -30,4 +30,8 @@ and can control mouse too
 
 # Project Stoped 
 ## i could not develop project cuase i stuck at sharescreen part and i couldn't develop good system for that, 
-## screenshot was not a good idea, maybe i'll find some batter ways in futre... 
+## screenshot was not a good idea, maybe i'll find some batter ways in futre...
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
